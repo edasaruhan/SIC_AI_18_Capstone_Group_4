@@ -15,6 +15,7 @@ Samsung Innovation Campus × Yeşilay capstone project · individual project.
 | `docs/` | Questionnaire item lists (public survey text) read by the data-dictionary script and its tests |
 | `tests/`, `tests_report/`, `tests_final/` | Synthetic tests only (no participant data) |
 | `panel/` | Local aggregate-only results panel (Submission 6), with a synthetic fixture generator and tests |
+| `reports/` | Final reports of Submissions 4, 5 and 6 (Word documents) |
 
 **Not in the repository, by design:** the raw data archive, any participant-level or derived row, split indices, out-of-fold predictions, fitted models, private run records and ledgers, filled authorisation files, and the disclosure review records. The repository does contain the file names and SHA-256 references of some private inputs: `config/p2_protected_hashes.json`, two build scripts (`scripts/build_data_dictionary.py`, `scripts/build_p12_artifacts.py`) and two tests pin them for integrity checks. A hash identifies a file; it does not contain the file's content.
 
@@ -78,14 +79,15 @@ The results in the reports were produced with the original version of the code. 
 
 ## Results and reports
 
-| Item | Status |
-|---|---|
-| Submission 4 report (data preparation and model exploration) | Prepared for separate submission to the course as a Word document (due 9 December 2026); results are shared only inside the report |
-| Submission 5 report (model refinement and test) | Prepared for separate submission to the course as a Word document (due 9 December 2026); MPD and MAE of the test set and the second subsample are not reported |
-| Submission 6 report (deployment) | Prepared for separate submission to the course as a Word document (due 9 December 2026) |
-| Aggregate result files (CSV and PNG) | Not added to this repository; the reviewed values appear only inside the reports |
+The final reports of Submissions 4, 5 and 6 are Word documents in `reports/`. Results are shared only inside the reports.
 
-Standalone result CSV and PNG files are not part of this repository. The panel therefore runs here only with its synthetic fixture.
+| No. | Report | File |
+|---|---|---|
+| 04 | Data Preparation, Feature Engineering and Model Exploration | [YouthShield_AI_Submission4_Data_Preparation_Model_Exploration.docx](reports/YouthShield_AI_Submission4_Data_Preparation_Model_Exploration.docx) |
+| 05 | Model Refinement and Test Submission | [YouthShield_AI_Submission5_Model_Refinement_Test.docx](reports/YouthShield_AI_Submission5_Model_Refinement_Test.docx) |
+| 06 | Deployment | [YouthShield_AI_Submission6_Deployment.docx](reports/YouthShield_AI_Submission6_Deployment.docx) |
+
+The Submission 5 report does not report the MPD and MAE of the test set and the second subsample. Standalone result CSV and PNG files are not part of this repository. The panel therefore runs here only with its synthetic fixture.
 
 ## Privacy rules
 
