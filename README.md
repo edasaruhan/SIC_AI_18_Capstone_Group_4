@@ -66,6 +66,8 @@ cd panel
 
 Expected: 29 tests OK (author's panel environment, 10 December 2026, this repository version). `make_synthetic_release.py` writes the folder `panel\synthetic_release\`; it is generated output and is not committed. The panel opens on `localhost` only and shows a "SYNTHETIC DATA" banner. With synthetic data, every number on screen is random and is not a project result.
 
+Panel details (principles, checks and the local exclude note): [`panel/README.md`](panel/README.md).
+
 ## Real-data runs
 
 Real-data steps are not reproducible from this repository alone, by design. Each one needs the data archive (verified against `config/source.json`), a filled single-use authorisation file and an interactive confirmation, and it writes only to a private, non-synchronised local folder. The steps, in order, were: ingest and quality control → split → descriptive EDA → nested cross-validation exploration (930 fits) → evaluation → report export (Submission 4); final selection → explanation → final tuning and refit (at most 26 fits) → one locked-test evaluation → second-subsample validation → report export (Submission 5). The experiment protocol (v1.0, not included here) fixed every rule in advance.
