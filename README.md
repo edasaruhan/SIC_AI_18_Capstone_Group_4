@@ -1,8 +1,10 @@
 # YouthShield AI
 
-Explainable count regression of **reported gambling-related problem indicators** (0–7) among young adults aged 19–34, using a public Portuguese survey. The project asks whether information on gambling motives and beliefs, and on perceived advertising exposure, improves prediction beyond demographics and gambling behaviour. The outcome is **not a clinical diagnosis or a validated scale**. The project produces aggregate research results only; it gives no individual scores or advice.
+*A capstone project for Samsung Innovation Campus × Yeşilay.*
 
-Samsung Innovation Campus × Yeşilay capstone project · individual project.
+YouthShield AI uses explainable count regression to model the number of self-reported gambling-related problem indicators (0–7) among young adults aged 19–34 in a publicly available Portuguese survey. The project examines whether gambling motives, beliefs and perceived advertising exposure improve prediction beyond demographics and gambling behaviour.
+
+The project reports aggregate research findings only and gives no individual scores or advice. The indicator count is **not a clinical diagnosis or a validated scale**.
 
 ## Reports
 
