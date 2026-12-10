@@ -1,0 +1,17 @@
+# Deny data and unreviewed artifacts from version control
+/data/
+/private/
+/results/
+/models/
+/.venv/
+/.env*
+__pycache__/
+.pytest_cache/
+*.sav
+*.zsav
+*.zip
+*.parquet
+*.pkl
+*.joblib
+*.npz
+*.npy

@@ -1,0 +1,10 @@
+{
+  "purpose": "P2 EDA extension lock (B01): extends the unchanged base code lock; base files are not modified.",
+  "created": "2026-12-05",
+  "revision": "2026-12-10: comment and docstring cleanup for the public repository. The code is unchanged (identical syntax trees once docstrings are removed); file hashes and the dependent locks and templates were regenerated. The results in the reports were produced with the as-run version of this lock, not with this revision.",
+  "extends_base_code_lock_sha256": "bc9873bca81b6bb4e08e291617abaab68412746eaaf40714370848f8b7eaf0da",
+  "files": {
+    "scripts/p2_eda.py": "397cf9b9849f2d6e4cd21b1b9c18bfa2dd659673f10a25c4a75d14de4ee39da5",
+    "config/p2_prior_cohort_releases.json": "92cd1681c98d705aed155b063c57f8db3bbcfe6f3b2afd0ce45d6446e3ff6ffd"
+  }
+}

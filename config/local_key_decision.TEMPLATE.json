@@ -1,0 +1,10 @@
+{
+  "decision_type": "YOUTHSHIELD_LOCAL_KEY_DECISION",
+  "version": 1,
+  "status": "TEMPLATE_NOT_APPROVED",
+  "approved_by": "project_owner",
+  "date": "YYYY-MM-DD",
+  "key": "QUESTIONNAIRE",
+  "ingest_run_valid_sha256": "SHA-256 OF RUN_VALID.json OF THE INGEST_QC RUN",
+  "statement": "I, the project owner, approve this field as the local participant key for private manifests only; it is never a model input or an external output."
+}

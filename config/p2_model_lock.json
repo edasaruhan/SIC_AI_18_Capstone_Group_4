@@ -1,0 +1,11 @@
+{
+  "purpose": "G2 model exploration extension lock: extends the unchanged base code lock; base files are not modified.",
+  "created": "2026-12-05",
+  "extends_base_code_lock_sha256": "a0bcbb6cd73638ad1cfa9e60d873031ebae465095f6b4f1f7c3d2cdb5e440087",
+  "files": {
+    "scripts/p2_model.py": "b4c42c18248ec0a888769cd6aef881c14b5ed1f075a856eacb6cb39208cafe55",
+    "scripts/p2_model_eval.py": "0317f89e650be800ebffdbcb6c99ca108231730b0bb3fbfde8049be643a47697",
+    "scripts/p2_model_xai.py": "b8ce7bfb13b19f02b4b6eb8a52191f50911562fcbf5c8d35c3f89438f322e7cc",
+    "config/g1_env_record.json": "61cc0d24fc3403ff392b4ae53bdcc5dce271d674bc10cf46c07d0681bac95731"
+  }
+}

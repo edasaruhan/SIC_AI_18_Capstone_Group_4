@@ -1,0 +1,11 @@
+{
+  "purpose": "P2 report extension lock (DEV_REPORT_EXPORT): extends the unchanged base code lock and model lock v2; no base, model or evaluate file is modified. Owner decisions K-R1..K-R6 (2026-12-06).",
+  "created": "2026-12-06",
+  "revision": "2026-12-10: comment and docstring cleanup for the public repository. The code is unchanged (identical syntax trees once docstrings are removed); file hashes and the dependent locks and templates were regenerated. The results in the reports were produced with the as-run version of this lock, not with this revision.",
+  "extends_base_code_lock_sha256": "bc9873bca81b6bb4e08e291617abaab68412746eaaf40714370848f8b7eaf0da",
+  "extends_model_lock_sha256": "7c4a4eca38a531e4d0003c531cc829aebd664c78952a2de885bbb96f91517b44",
+  "files": {
+    "scripts/p2_report.py": "c8e361e0767df4747892ef4700f2be096a9f6ebd891aa9e45bcda1a249349847",
+    "tests_report/test_p2_report.py": "96bd6db057632b9aced33d0c611e486cb34d3625949ede85403613a5073d0db5"
+  }
+}

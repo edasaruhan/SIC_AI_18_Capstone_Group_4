@@ -1,0 +1,6 @@
+{
+  "purpose": "Cohort-level (497) statistic families that may have been shared before P2 (feasibility/review material) and cannot be verified against the local ledger. Dev EDA suppresses these families: dev minus an earlier cohort figure would expose the test part. Removing a family needs an audited change after the owner checked the earlier material.",
+  "unverified_cohort_level_families": [
+    "TARGET_DISTRIBUTION"
+  ]
+}

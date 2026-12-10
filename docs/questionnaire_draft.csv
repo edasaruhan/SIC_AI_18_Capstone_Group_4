@@ -1,0 +1,83 @@
+﻿question_or_variable_pattern,questionnaire_page,meaning,valid_codes_draft,special_codes_draft,routing_draft,candidate_block,decision_status,review_note
+Questionnaire no.; COUNTY; DISTRICT,1,Identifier / detailed residence,metadata,metadata,all,none,EXCLUDE_LOCKED,K04; exact SAV names except known COUNTY/DISTRICT require metadata
+REGION; NUTS II,1,Regional geography,quota 1–7; NUTS II 1–5,,all,E1,CANDIDATE,Use one region representation only; confirm metadata and privacy
+SAMPLE,metadata,Subsample,"1,2",,all,none,FILTER_ONLY,Verification; never feature
+F2,1,Lifetime gambling,"1,2",,all,none,ROUTING_ONLY_PROPOSED,Constant within eligible cohort expected; verify later
+GM_1a,2,Lifetime participation by mode,"1,2",,F2=1,E2,CANDIDATE,No lifetime participation establishes no participation in shorter periods for same mode
+GM_1b,2,Lifetime participation by mode,"1,2",,F2=1,E2,CANDIDATE,No lifetime participation establishes no participation in shorter periods for same mode
+GM_2_off,2,lifetime frequency off,1–7,99 nonresponse,GM_1a/b=1; GM_3b also after GM_3a !=1,E2,CANDIDATE,K01/K03; 99 not participation; distinguish structural absence
+GM_2_on,2,lifetime frequency on,1–7,99 nonresponse,GM_1a/b=1; GM_3b also after GM_3a !=1,E2,CANDIDATE,K01/K03; 99 not participation; distinguish structural absence
+GM_3a_off,2,12 months frequency off,1–7,99 nonresponse,GM_1a/b=1; GM_3b also after GM_3a !=1,E2,CANDIDATE,K01/K03; 99 not participation; distinguish structural absence
+GM_3a_on,2,12 months frequency on,1–7,99 nonresponse,GM_1a/b=1; GM_3b also after GM_3a !=1,E2,CANDIDATE,K01/K03; 99 not participation; distinguish structural absence
+GM_3b_off,2,3 months frequency off,1–7,99 nonresponse,GM_1a/b=1; GM_3b also after GM_3a !=1,E2,CANDIDATE,K01/K03; 99 not participation; distinguish structural absence
+GM_3b_on,2,3 months frequency on,1–7,99 nonresponse,GM_1a/b=1; GM_3b also after GM_3a !=1,E2,CANDIDATE,K01/K03; 99 not participation; distinguish structural absence
+GM_4a.*_off,3,Product-specific frequency,1–7,"98 is other ITEM number, not blanket sentinel",mode and frequency routing; loot boxes online only,E2,CANDIDATE,Expand by SAV; unknown route cannot be zero
+GM_4.1_off,3,Typical monthly expenditure category,ambiguous; 1–5 printed,99,questionnaire routes GM_3a/b=1 here too,E2,PENDING,Duplicate code 5 and overlapping 11–60 vs 21–40; resolve with metadata
+GM_4.2_off,3,Exact monthly expenditure,nonnegative if verified,9999 in questionnaire; 9999.99 labeled Not specified,mode-specific; confirm,E2,PENDING,Do not remove real 99; inspect currency/routing
+GM_4a.*_on,3,Product-specific frequency,1–7,"98 is other ITEM number, not blanket sentinel",mode and frequency routing; loot boxes online only,E2,CANDIDATE,Expand by SAV; unknown route cannot be zero
+GM_4.1_on,3,Typical monthly expenditure category,ambiguous; 1–5 printed,99,questionnaire routes GM_3a/b=1 here too,E2,PENDING,Duplicate code 5 and overlapping 11–60 vs 21–40; resolve with metadata
+GM_4.2_on,3,Exact monthly expenditure,nonnegative if verified,9999 in questionnaire; 9999.99 labeled Not specified,mode-specific; confirm,E2,PENDING,Do not remove real 99; inspect currency/routing
+GM_4b,2,Mentioned in duplication instruction,unknown,,unknown,none,PENDING,No corresponding question in supplied form; verify SAV existence
+OG_1,4,Age started internet use,age,99,all,none,EXCLUDE_PROPOSED,Not in locked blocks clearly; confirm scope
+OG_2.*,4–5,Online-specific devices/place/time/attraction,question-specific,,GM_1b=1,none,EXCLUDE_LOCKED,K03; OG_4 prose 1–5 vs table 1–7
+OG_3.1.*,4–5,Online-specific devices/place/time/attraction,question-specific,,GM_1b=1,none,EXCLUDE_LOCKED,K03; OG_4 prose 1–5 vs table 1–7
+OG_3.2,4–5,Online-specific devices/place/time/attraction,question-specific,,GM_1b=1,none,EXCLUDE_LOCKED,K03; OG_4 prose 1–5 vs table 1–7
+OG_4.*,4–5,Online-specific devices/place/time/attraction,question-specific,,GM_1b=1,none,EXCLUDE_LOCKED,K03; OG_4 prose 1–5 vs table 1–7
+OG_5.1A,7–8,Preoccupation,1–4,invalid other,"F2=1, age>18",target,TARGET_ONLY,1->0; 2–4->1; no target imputation
+OG_5.2A,7–8,Increasing amounts,1–4,invalid other,"F2=1, age>18",target,TARGET_ONLY,1->0; 2–4->1; no target imputation
+OG_5.3A,7–8,Distress on reduction,1–4,invalid other,"F2=1, age>18",target,TARGET_ONLY,1->0; 2–4->1; no target imputation
+OG_5.4A,7–8,Exceeding planned expenditure,1–4,invalid other,"F2=1, age>18",target,TARGET_ONLY,1->0; 2–4->1; no target imputation
+OG_5.5A,7–8,Escape,1–4,invalid other,"F2=1, age>18",target,TARGET_ONLY,1->0; 2–4->1; no target imputation
+OG_5.6A,7–8,Chasing losses,1–4,invalid other,"F2=1, age>18",target,TARGET_ONLY,1->0; 2–4->1; no target imputation
+OG_5.7A,7–8,Deception,1–4,invalid other,"F2=1, age>18",target,TARGET_ONLY,1->0; 2–4->1; no target imputation
+OG_5.*J,6–7,Youth problem indicators,1–4,,F2=1 age<=18,none,EXCLUDE_LOCKED,Target counterpart; no predictors
+GB_A1.1,9,Gambling system works,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.2,9,Feel better,1–7 verified,,"SAMPLE=1,F2=1",none,EXCLUDE_LOCKED,Locked conceptual overlap / ambiguous item
+GB_A1.3,9,Lucky person,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.4,9,Solve problems,1–7 verified,,"SAMPLE=1,F2=1",none,EXCLUDE_LOCKED,Locked conceptual overlap / ambiguous item
+GB_A1.5,9,Positive attitude,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.6,9,Lucky day,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.7,9,Fate helps,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.8,9,Experience,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.9,9,After losses time to win,1–7 verified,,"SAMPLE=1,F2=1",none,EXCLUDE_LOCKED,Locked conceptual overlap / ambiguous item
+GB_A1.10,9,Know more than others,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.11,9,System beats odds,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.12,9,Lucky object,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.13,9,Won before,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Priority conceptual overlap review: preoccupation / stopping / money / prior winning; not automatically excluded
+GB_A1.14,9,Prayer/rituals,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.15,9,Confidence,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.16,9,Lucky machine/place/day,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.17,9,Deserve win,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.18,9,Influence outcome,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.19,9,Beat other players,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.20,9,Special feeling,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.21,9,Need money,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Priority conceptual overlap review: preoccupation / stopping / money / prior winning; not automatically excluded
+GB_A1.22,9,Might miss opportunity,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Priority conceptual overlap review: preoccupation / stopping / money / prior winning; not automatically excluded
+GB_A1.23,9,Planned half hour then leave,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Priority conceptual overlap review: preoccupation / stopping / money / prior winning; not automatically excluded
+GB_A1.24,9,Special/different,1–7 verified,,"SAMPLE=1,F2=1",E3,CANDIDATE,Review target overlap and routing
+GB_A1.25,9,Other consequences,1–7 verified,,"SAMPLE=1,F2=1",none,EXCLUDE_LOCKED,Locked conceptual overlap / ambiguous item
+GB_A2.1,9,TV,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_A2.2,9,Social media,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_A2.3,9,Sports signage,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_A2.4,9,Radio,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_A2.5,9,Websites,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_A2.6,9,Popups,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_A2.7,9,In-store,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_A2.8,9,Outdoor,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_A2.9,9,Influencers,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_A2.10,9,Streaming,1–5 verified,,"SAMPLE=1, all",E4,CANDIDATE,"30 day exposure; questionnaire numeric table incomplete, SAV confirms"
+GB_C1.*; GB_C2.*,10–12,Health / consequences,question-specific,,SAMPLE=2; C2 F2=1,none,EXCLUDE_LOCKED,Do not model; C2 prose/table range conflict
+SD_1,13–14,Gender,1–4,4 prefer not to say,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+SD_2_NÚM,13–14,Age,19–34 cohort,,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+SD_3,13–14,Education,1–4,,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+SD_3 parent education,13–14,Parent education,1–4,,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+SD_4,13–14,Marital status,1–4,,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+SD_5,13–14,Employment,1–5,,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+SD_5a,13–14,Occupation,metadata,99 unlabelled,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+SD_5b,13–14,Occupational performance,1–5,,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+SD_6,13–14,Weekly available money,nonnegative if verified,9999 questionnaire vs 9999.99 observed,all unless metadata/routing indicates otherwise,none,EXCLUDE_PROPOSED,Prior verification 63.2% special-like value in raw dataset; meaning unlabelled; exclusion proposed not approved
+SD_7,13–14,Household size,positive integer,,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+SD_8,13–14,Income adequacy,1–5,"7 refusal,9 unknown verified",all unless metadata/routing indicates otherwise,E1,CANDIDATE,K04: 7/9 one separate nonresponse category
+SD_8a,13–14,Monthly household income,metadata,,all unless metadata/routing indicates otherwise,none,EXCLUDE_LOCKED,"Check exact names, routing, duplicates, necessity and privacy"
+SD_9.*,13–14,Household amenities,"1,2",prefer not to answer item,all unless metadata/routing indicates otherwise,E1,CANDIDATE,"Check exact names, routing, duplicates, necessity and privacy"
+TXT_*,3–4,Free text,not used,,conditional,none,EXCLUDE_LOCKED,Four known TXT fields; no content reading

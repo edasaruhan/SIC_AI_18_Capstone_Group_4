@@ -1,0 +1,20 @@
+{
+  "purpose": "P2 code lock (B01): hashes of the P2 scripts and P2 config used by real-data commands. Any change needs an audited revision, a new lock and new authorization/approval records.",
+  "created": "2026-12-05",
+  "revision": "2026-12-10: comment and docstring cleanup for the public repository. The code is unchanged (identical syntax trees once docstrings are removed); file hashes and the dependent locks and templates were regenerated. The results in the reports were produced with the as-run version of this lock, not with this revision.",
+  "files": {
+    "scripts/p2_config.py": "3772cd8cf453e536010d76c6ea213731f1e322710572170fb1e892dbf5968def",
+    "scripts/p2_errors.py": "2651ace70478c80f6c240b218c8b0208e17dea0f7a06f05b724577e581d0fb93",
+    "scripts/p2_guard.py": "30ac27ae95297a8550c3b2174a7e4be1eda447fe8887d12be654d240a8a522a3",
+    "scripts/p2_reader.py": "42bca6eff4ddc3cfcb5f8f79936a4a81e3cca20c8fc473e36bee85909b6660b7",
+    "scripts/p2_cohort.py": "fff874ae4b55578b6519178a68ef3588b8908facc210f5170c97a692807bfaab",
+    "scripts/p2_qc.py": "3944a45353e4542094baa78921875d956c8bd72c93f73ed7df2e8ec93eee94cf",
+    "scripts/p2_disclosure.py": "59048e514df5cb45156a26240ddce675e5e7f2c83a36db43b1ea93aced477f8d",
+    "scripts/p2_split.py": "99580af00693821177e5bafd96a2fec28adc3de999e71e937418cf66fb7a9996",
+    "scripts/p2_allowlist.py": "17b965e2e10b7b69d0ce1a7c554aa3bb855780f94e0803c3edbbf5ab83dd5ad4",
+    "scripts/p2_isolation.py": "8a1eb819eb2dd4a40890f4e4a03bfe83ceb73bf92320b81b0471c92bd62eb4fb",
+    "scripts/p2_cli.py": "70baad3f8843e213f9f4baf6d7544f3f2c62014252d0d0c2be3dd6f5cf4d3896",
+    "scripts/p2_diagnose.py": "a0d2fb0a51a065580784c29def95ea121997084dde1d126e5fa220be6fe31c7b",
+    "config/p2_protected_hashes.json": "e11c9ba38b87fa94c4392cf389ff2d28657f873471dd9f8f3710113d80877739"
+  }
+}

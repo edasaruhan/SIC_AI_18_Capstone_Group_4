@@ -1,0 +1,14 @@
+{
+  "authorization_type": "YOUTHSHIELD_DEV_EDA_AUTHORIZATION",
+  "version": 1,
+  "status": "TEMPLATE_NOT_AUTHORIZED",
+  "authorized_by": "project_owner",
+  "date": "YYYY-MM-DD",
+  "mode": "DEV_EDA",
+  "protocol_sha256": "cd7519f5d943759318bfb9b009b8e3e81e739da3b5e583efd2657440b12ed170",
+  "clearance_sha256": "791ee3391a2a7a544752f4e68b6ead43c47374daf40e58c8a79b32c020c3c052",
+  "code_lock_sha256": "bc9873bca81b6bb4e08e291617abaab68412746eaaf40714370848f8b7eaf0da",
+  "eda_lock_sha256": "1bb0b91d1506fdd1b22e86caa21e631082ddaeb5dca8353095eb3cf651073329",
+  "dev_run_valid_sha256": "SHA-256 OF RUN_VALID.json OF THE DEV_MATERIALIZE RUN",
+  "statement": "I, the project owner, explicitly authorize descriptive EDA on the verified DEV partition only, without test or sample-2 data, preprocessing fits, feature selection or model training."
+}

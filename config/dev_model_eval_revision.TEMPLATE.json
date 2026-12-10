@@ -1,0 +1,19 @@
+{
+  "revision_type": "YOUTHSHIELD_EVAL_REVISION_RECORD",
+  "version": 1,
+  "status": "TEMPLATE_NOT_APPROVED",
+  "approved_by": "project_owner",
+  "date": "YYYY-MM-DD",
+  "exploration_run_valid_sha256": "SHA-256 OF RUN_VALID.json OF THE DEV_MODEL_EXPLORATION RUN",
+  "fit_file_sha256": "SHA-256 OF scripts/p2_model.py AT FIT TIME (unchanged)",
+  "previous_eval_file_sha256": "SHA-256 OF scripts/p2_model_eval.py AT FIT TIME",
+  "new_eval_file_sha256": "SHA-256 OF THE REVISED scripts/p2_model_eval.py",
+  "previous_model_lock_sha256": "SHA-256 OF THE MODEL LOCK RECORDED BY THE EXPLORATION RUN",
+  "new_model_lock_sha256": "SHA-256 OF THE NEW MODEL LOCK THAT INCLUDES THE REVISED FILE",
+  "results_seen": false,
+  "reason": "SHORT PLAIN TEXT",
+  "scientific_impact_reviewed": false,
+  "all_models_reevaluated": false,
+  "affects_inner_selection_or_training": false,
+  "statement": "I, the project owner, approve this evaluation-code revision after reviewing its scientific impact. It does not affect inner candidate selection or training; all models are re-evaluated with the same rules; earlier code, locks and outputs are kept."
+}

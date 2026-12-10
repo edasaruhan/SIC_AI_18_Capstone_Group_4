@@ -1,0 +1,13 @@
+{
+  "approval_type": "YOUTHSHIELD_FEATURE_SCOPE_APPROVAL",
+  "version": 1,
+  "status": "TEMPLATE_NOT_APPROVED",
+  "approved_by": "project_owner",
+  "date": "YYYY-MM-DD",
+  "allowlist_proposal_sha256": "SHA-256 OF THE PROPOSAL CSV",
+  "include_conditional_sd9": "false (JSON boolean; SD_9 excluded by R1-15)",
+  "ingest_run_valid_sha256": "SHA-256 OF RUN_VALID.json OF THE INGEST_QC RUN",
+  "key_decision_sha256": "SHA-256 OF THE LOCAL KEY DECISION FILE",
+  "code_lock_sha256": "bc9873bca81b6bb4e08e291617abaab68412746eaaf40714370848f8b7eaf0da",
+  "statement": "I, the project owner, approve this exact allowlist proposal as the locked feature scope (P2.2). This is not the final D2 acceptance."
+}

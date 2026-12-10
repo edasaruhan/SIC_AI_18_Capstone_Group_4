@@ -1,0 +1,193 @@
+{
+ "record_type": "YOUTHSHIELD_G1_ENVIRONMENT_RECORD",
+ "version": 1,
+ "created_utc": "2026-12-05T19:06:39Z",
+ "protocol_section": "7",
+ "status": "PASS",
+ "checks": {
+  "interpreter_is_project_venv": true,
+  "python_version_expected": true,
+  "thread_env_set_before_numeric_import": true,
+  "pip_check_clean": true,
+  "freeze_equals_lock": true,
+  "import_versions_equal_lock": true,
+  "smoke_poisson_predictions_valid": true,
+  "smoke_poisson_bit_identical_refit": true,
+  "smoke_poisson_mpd_matches_sklearn": true,
+  "smoke_poisson_mae_finite": true,
+  "smoke_poisson_spearman_finite": true,
+  "smoke_hgb_predictions_valid": true,
+  "smoke_hgb_bit_identical_refit": true,
+  "smoke_hgb_mpd_matches_sklearn": true,
+  "smoke_hgb_mae_finite": true,
+  "smoke_hgb_spearman_finite": true,
+  "smoke_dummy_predictions_valid": true,
+  "smoke_d2_computable": true,
+  "smoke_poisson_empty_training_column_kept": true,
+  "smoke_unknown_category_all_zero": true,
+  "smoke_hgb_categorical_features_none": true,
+  "smoke_convergence_warning_raised_as_error": true,
+  "thread_pools_single_threaded": true,
+  "thread_pools_single_threaded_under_limits": true,
+  "openmp_pool_present": true,
+  "blas_pool_present": true
+ },
+ "findings": {
+  "G1-B01": {
+   "raises_on_all_nan_training_column": true,
+   "error_type": "ValueError",
+   "constant_fill_bit_identical_to_column_left_out": true,
+   "constant_training_column_fits": true,
+   "one_value_plus_nan_training_column_fits": true,
+   "summary": "HGB raises on a numeric column with no valid training value; protocol section 5 expects the column to be unusable for splits instead. Informational; owner decision needed before G2/G3."
+  }
+ },
+ "probe_g1_b01": {
+  "raises_on_all_nan_training_column": true,
+  "error_type": "ValueError",
+  "constant_fill_bit_identical_to_column_left_out": true,
+  "constant_training_column_fits": true,
+  "one_value_plus_nan_training_column_fits": true
+ },
+ "interpreter": "project .venv",
+ "python": {
+  "version": "3.12.10",
+  "implementation": "CPython",
+  "compiler": "MSC v.1943 64 bit (AMD64)",
+  "build": [
+   "tags/v3.12.10:0cc8128",
+   "Apr  8 2025 12:21:36"
+  ]
+ },
+ "os": {
+  "system": "Windows",
+  "release": "11",
+  "version": "10.0.26200",
+  "machine": "AMD64"
+ },
+ "cpu": {
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cpus": 8
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1"
+ },
+ "thread_pools": [
+  {
+   "user_api": "blas",
+   "internal_api": "openblas",
+   "prefix": "libscipy_openblas",
+   "version": "0.3.31.188.0",
+   "num_threads": 1,
+   "threading_layer": "pthreads",
+   "architecture": "SkylakeX"
+  },
+  {
+   "user_api": "openmp",
+   "internal_api": "openmp",
+   "prefix": "vcomp",
+   "version": null,
+   "num_threads": 1,
+   "threading_layer": null,
+   "architecture": null
+  },
+  {
+   "user_api": "blas",
+   "internal_api": "openblas",
+   "prefix": "libscipy_openblas",
+   "version": "0.3.31.dev",
+   "num_threads": 1,
+   "threading_layer": "pthreads",
+   "architecture": "SkylakeX"
+  }
+ ],
+ "thread_pools_under_limits_1": [
+  {
+   "user_api": "blas",
+   "internal_api": "openblas",
+   "prefix": "libscipy_openblas",
+   "version": "0.3.31.188.0",
+   "num_threads": 1,
+   "threading_layer": "pthreads",
+   "architecture": "SkylakeX"
+  },
+  {
+   "user_api": "openmp",
+   "internal_api": "openmp",
+   "prefix": "vcomp",
+   "version": null,
+   "num_threads": 1,
+   "threading_layer": null,
+   "architecture": null
+  },
+  {
+   "user_api": "blas",
+   "internal_api": "openblas",
+   "prefix": "libscipy_openblas",
+   "version": "0.3.31.dev",
+   "num_threads": 1,
+   "threading_layer": "pthreads",
+   "architecture": "SkylakeX"
+  }
+ ],
+ "freeze": [
+  "cloudpickle==3.1.3",
+  "contourpy==1.4.0",
+  "cycler==0.12.1",
+  "fonttools==4.69.1",
+  "joblib==1.6.0",
+  "kiwisolver==1.5.1",
+  "matplotlib==3.11.2",
+  "narwhals==2.21.0",
+  "numpy==2.4.4",
+  "packaging==26.2",
+  "pandas==3.0.2",
+  "pillow==12.2.0",
+  "pyparsing==3.3.2",
+  "pyreadstat==1.3.8",
+  "python-dateutil==2.9.0.post0",
+  "scikit-learn==1.9.1",
+  "scipy==1.18.1",
+  "six==1.17.0",
+  "threadpoolctl==3.8.0",
+  "tzdata==2026.2"
+ ],
+ "freeze_sha256": "c86365f8825dbdfc89de355c67a4f35d417c67bf4878fc1ccf2ee303d150b1ca",
+ "freeze_vs_lock": {
+  "missing_from_env": [],
+  "not_in_lock": []
+ },
+ "requirements_lock_sha256": "3de699704aacf6d486c2dc64c8befb416c5d53c049a3f17a2ff2be8c506ba0c2",
+ "import_versions": {
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "pyreadstat": "1.3.8",
+  "matplotlib": "3.11.2",
+  "joblib": "1.6.0",
+  "threadpoolctl": "3.8.0"
+ },
+ "smoke_design": {
+  "data": "synthetic only",
+  "n_train": 300,
+  "n_eval": 100,
+  "pipelines": "protocol section 5 Poisson (alpha 1) and HGB (H1), Dummy mean",
+  "outside_fit_budget": true
+ },
+ "timings_seconds": {
+  "poisson_two_fits": 0.139,
+  "hgb_two_fits": 0.149,
+  "smoke_total": 0.486,
+  "probe_g1_b01": 0.238,
+  "total": 5.346
+ },
+ "timing_note": "synthetic wall-clock on this machine; not a guarantee for real-data runs",
+ "network_blocked_in_process": true,
+ "participant_data_used": false,
+ "real_fit_attempts": 0
+}

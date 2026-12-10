@@ -1,0 +1,13 @@
+{
+  "authorization_type": "YOUTHSHIELD_REAL_DATA_AUTHORIZATION",
+  "version": 1,
+  "status": "TEMPLATE_NOT_AUTHORIZED",
+  "authorized_by": "project_owner",
+  "date": "YYYY-MM-DD",
+  "modes": [],
+  "protocol_sha256": "cd7519f5d943759318bfb9b009b8e3e81e739da3b5e583efd2657440b12ed170",
+  "clearance_sha256": "791ee3391a2a7a544752f4e68b6ead43c47374daf40e58c8a79b32c020c3c052",
+  "archive_sha256": "09aff047e967d92b98e1bb5140becd3f2ded6f28ec0b66f60001006581e75f64",
+  "code_lock_sha256": "bc9873bca81b6bb4e08e291617abaab68412746eaaf40714370848f8b7eaf0da",
+  "statement": "I, the project owner, explicitly authorize the listed real-data processing modes for YouthShield AI on my local machine under protocol v1.0 and clearance v1.1."
+}

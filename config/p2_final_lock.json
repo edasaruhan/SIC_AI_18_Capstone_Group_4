@@ -1,0 +1,12 @@
+{
+  "extends_base_code_lock_sha256": "bc9873bca81b6bb4e08e291617abaab68412746eaaf40714370848f8b7eaf0da",
+  "extends_model_lock_sha256": "7c4a4eca38a531e4d0003c531cc829aebd664c78952a2de885bbb96f91517b44",
+  "files": {
+    "scripts/p2_final.py": "c0b5136e322e9a95c59b40868276a4d73f80e7c17d10524199087513be3117d9",
+    "tests_final/test_p2_final.py": "7bc9f6a4f4fb49d297ea8beb1bf780c7a0aeba8a365ac481e07f0b734c62eb5e"
+  },
+  "lock_type": "YOUTHSHIELD_P2_FINAL_EXTENSION_LOCK",
+  "note": "Assignment-5 extension. Base files, model lock v2 files and the report extension are unchanged.",
+  "revision": "2026-12-10: comment and docstring cleanup for the public repository. The code is unchanged (identical syntax trees once docstrings are removed); file hashes and the dependent locks and templates were regenerated. The results in the reports were produced with the as-run version of this lock, not with this revision.",
+  "version": 1
+}

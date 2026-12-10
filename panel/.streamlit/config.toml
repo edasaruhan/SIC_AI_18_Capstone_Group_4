@@ -1,0 +1,34 @@
+# Local, aggregate-only panel: bind to this machine only, no usage statistics, no file uploads.
+[server]
+address = "localhost"
+headless = true
+runOnSave = false
+fileWatcherType = "none"
+maxUploadSize = 1
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[global]
+developmentMode = false
+
+# Visual theme only (no external fonts or services): warm grey surface, navy text, one petrol accent.
+[theme]
+base = "light"
+primaryColor = "#0F6E7A"
+backgroundColor = "#F4F2EE"
+secondaryBackgroundColor = "#EAE6DF"
+textColor = "#14213D"
+linkColor = "#0F6E7A"
+borderColor = "#DDD8CF"
+baseRadius = "small"
+showWidgetBorder = false
+# Bundled Streamlit fonts only (served locally): Source Sans for text, Source Serif for headings.
+font = "sans-serif"
+headingFont = "serif"
+baseFontSize = 16

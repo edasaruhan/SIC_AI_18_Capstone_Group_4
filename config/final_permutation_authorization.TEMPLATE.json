@@ -1,0 +1,18 @@
+{
+  "authorization_type": "YOUTHSHIELD_FINAL_PERMUTATION_AUTHORIZATION",
+  "version": 1,
+  "status": "TEMPLATE_NOT_AUTHORIZED",
+  "authorized_by": "project_owner",
+  "date": "YYYY-MM-DD",
+  "mode": "FINAL_PERMUTATION",
+  "protocol_sha256": "cd7519f5d943759318bfb9b009b8e3e81e739da3b5e583efd2657440b12ed170",
+  "clearance_sha256": "791ee3391a2a7a544752f4e68b6ead43c47374daf40e58c8a79b32c020c3c052",
+  "code_lock_sha256": "bc9873bca81b6bb4e08e291617abaab68412746eaaf40714370848f8b7eaf0da",
+  "model_lock_sha256": "7c4a4eca38a531e4d0003c531cc829aebd664c78952a2de885bbb96f91517b44",
+  "final_lock_sha256": "f8475f53af0dfeb6047fa2de27bae53e83246d343bd2629d46eb597bb41349a5",
+  "g1_record_sha256": "61cc0d24fc3403ff392b4ae53bdcc5dce271d674bc10cf46c07d0681bac95731",
+  "selection_run_valid_sha256": "SHA-256 OF RUN_VALID.json OF THE FINAL_SELECTION RUN",
+  "exploration_run_valid_sha256": "SHA-256 OF RUN_VALID.json OF THE DEV_MODEL_EXPLORATION RUN",
+  "dev_run_valid_sha256": "SHA-256 OF RUN_VALID.json OF THE DEV_MATERIALIZE RUN",
+  "statement": "I, the project owner, explicitly authorize one grouped permutation run on dev out-of-fold data with the stored outer pipelines for the pairs named by the given selection run, without any fit, test or sample-2 data. Outputs stay private. This authorization is single use."
+}

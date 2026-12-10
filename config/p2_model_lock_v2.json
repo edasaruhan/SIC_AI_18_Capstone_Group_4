@@ -1,0 +1,16 @@
+{
+  "purpose": "G2 model exploration extension lock v2 (after G2-D01..D09 remediation); extends the unchanged base code lock; base files are not modified.",
+  "created": "2026-12-05",
+  "revision": "2026-12-10: comment and docstring cleanup for the public repository. The code is unchanged (identical syntax trees once docstrings are removed); file hashes and the dependent locks and templates were regenerated. The results in the reports were produced with the as-run version of this lock, not with this revision.",
+  "supersedes": {
+    "file": "config/p2_model_lock.json",
+    "sha256": "de6cfa1cfd666993c2425a0d581f7ab87bc8797da8d857ebbcf313b94d7a3ca2"
+  },
+  "extends_base_code_lock_sha256": "bc9873bca81b6bb4e08e291617abaab68412746eaaf40714370848f8b7eaf0da",
+  "files": {
+    "scripts/p2_model.py": "a141e83656ff95b51cb7b68e24b5689b91c4155be5bcbb53679ae94cb2c538b7",
+    "scripts/p2_model_eval.py": "28ebf0a9bc3dc1aac2970bdb248dc23d1e3ae31b1049f725cfe171d309280029",
+    "scripts/p2_model_xai.py": "72b561a8f157e0b7023b06da685c91ff6a4e3f28bea200456721ca2f2d0a2f72",
+    "config/g1_env_record.json": "61cc0d24fc3403ff392b4ae53bdcc5dce271d674bc10cf46c07d0681bac95731"
+  }
+}
